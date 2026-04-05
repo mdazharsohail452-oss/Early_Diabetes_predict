@@ -1,7 +1,0 @@
-streamlit
-scikit-learn
-numpy
-seaborn
-matplotlib
-joblib
-imbalanced-learn
